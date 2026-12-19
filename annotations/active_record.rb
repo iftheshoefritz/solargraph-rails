@@ -206,6 +206,12 @@ class ActiveRecord::Base
   # @return [Array<self>, self]
   def self.build(attributes = nil, &block); end
 
+  # `extend ActiveRecord::Relation` above brings in an untyped `new` that
+  # otherwise shadows ActiveRecord::Inheritance::ClassMethods#new.
+
+  # @return [self]
+  def self.new(attributes = nil, &block); end
+
   # @return [self]
   def reload; end
 
