@@ -2941,14 +2941,8 @@ ActiveRecord::Base.new:
   types:
   - self
   skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
   - 0.62.0
   - 0.62.1
-  - 0.62.2
   - branch-castwide-master
 ActiveRecord::Base.next_sequence_value:
   types:
