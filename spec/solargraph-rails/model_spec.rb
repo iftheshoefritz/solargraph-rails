@@ -164,6 +164,8 @@ RSpec.describe Solargraph::Rails::Model do
 
   %w[find_or_create_by find_or_create_by! find_or_initialize_by].each do |method_name|
     it "types #{method_name} as the model class" do
+      skip 'Solargraph 0.48.0 reads return types from @return, not @overload' if Solargraph::VERSION == '0.48.0'
+
       load_string 'app/models/person.rb',
         <<~RUBY
         class Person < ActiveRecord::Base
