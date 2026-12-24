@@ -131,16 +131,8 @@ Time.descendants:
   skip: false
 Time.duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.60.3
-  - 0.60.4
-  - branch-castwide-master
+  - Boolean
+  skip: false
 Time.find_zone:
   types:
   - ActiveSupport::TimeZone
@@ -162,16 +154,8 @@ Time.find_zone!:
   - 0.52.0
 Time.html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.60.3
-  - 0.60.4
-  - branch-castwide-master
+  - Boolean
+  skip: false
 Time.in?:
   types:
   - Boolean
@@ -335,33 +319,9 @@ Time#+:
   skip: false
 Time#-:
   types:
-  - self
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - 0.60.3
-  - 0.60.4
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - Float
+  - Time
+  skip: false
 Time#<=>:
   types:
   - "-1"
@@ -377,19 +337,18 @@ Time#<=>:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - 0.60.3
   - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -407,8 +366,13 @@ Time#acts_like_time?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
-  - 0.60.3
+  - 0.57.0
+  - 0.58.2
   - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 Time#advance:
   types:
@@ -470,32 +434,7 @@ Time#all_year:
 Time#as_json:
   types:
   - String
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - 0.60.3
-  - 0.60.4
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  skip: false
 Time#at_beginning_of_day:
   types:
   - undefined
@@ -609,8 +548,13 @@ Time#blank?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
-  - 0.60.3
+  - 0.57.0
+  - 0.58.2
   - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 Time#change:
   types:
@@ -632,8 +576,10 @@ Time#compare_with_coercion:
   - 0.50.0
   - 0.51.2
   - 0.52.0
-  - 0.60.3
   - 0.60.4
+  - 0.61.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 Time#days_ago:
   types:
@@ -653,16 +599,8 @@ Time#deep_dup:
   skip: false
 Time#duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.60.3
-  - 0.60.4
-  - branch-castwide-master
+  - Boolean
+  skip: false
 Time#end_of_day:
   types:
   - undefined
@@ -709,16 +647,8 @@ Time#future?:
   skip: false
 Time#html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.60.3
-  - 0.60.4
-  - branch-castwide-master
+  - Boolean
+  skip: false
 Time#in:
   types:
   - undefined
@@ -787,33 +717,9 @@ Time#minus_with_duration:
   skip: false
 Time#minus_without_coercion:
   types:
-  - self
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - 0.60.3
-  - 0.60.4
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - Float
+  - Time
+  skip: false
 Time#monday:
   types:
   - undefined
@@ -1015,19 +921,18 @@ Time#utc_to_local_returns_utc_offset_times:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - 0.60.3
   - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
