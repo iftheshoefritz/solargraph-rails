@@ -1,6 +1,3 @@
-require 'date'
-require 'active_support/core_ext'
-
 class Date
   # @param form [Symbol]
   # @return [Time]
@@ -11,12 +8,6 @@ class Date
 
   # @return [self]
   def +(other); end
-
-  # @return [String]
-  def readable_inspect; end
-
-  # @return [-1, 0, 1, nil]
-  def compare_with_coercion(other); end
 
   # @return [-1, 0, 1, nil]
   def <=>(other); end
@@ -30,10 +21,18 @@ class Date
 end
 
 class DateTime < Date
-  # @return [String]
-  def readable_inspect; end
-
   # @param format [Symbol]
   # @return [String]
   def to_formatted_s(format = :some_default); end
 end
+
+# @!override Date#blank?
+#   @return [Boolean]
+# @!override Date#acts_like_date?
+#   @return [Boolean]
+# @!override DateTime#blank?
+#   @return [Boolean]
+# @!override DateTime#acts_like_date?
+#   @return [Boolean]
+# @!override DateTime#acts_like_time?
+#   @return [Boolean]
