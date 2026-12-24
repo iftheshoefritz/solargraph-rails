@@ -245,10 +245,13 @@ String#acts_like_string?:
   - 0.52.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 String#as_json:
   types:
-  - String
+  - self
   skip: false
 String#at:
   types:
@@ -364,7 +367,6 @@ String#ext:
   - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 String#first:
   types:
@@ -488,7 +490,6 @@ String#pathmap:
   - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 String#pluralize:
   types:
