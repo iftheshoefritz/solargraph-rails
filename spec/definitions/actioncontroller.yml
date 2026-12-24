@@ -75,6 +75,9 @@ ActionController::Base.allow_forgery_protection:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -100,6 +103,9 @@ ActionController::Base.allow_forgery_protection=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -146,6 +152,10 @@ ActionController::Base.append_view_path:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.around_action:
   types:
   - void
@@ -219,6 +229,10 @@ ActionController::Base.build_view_context_class:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.cache_store:
   types:
   - undefined
@@ -270,6 +284,10 @@ ActionController::Base.config:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.configure:
   types:
   - void
@@ -281,6 +299,10 @@ ActionController::Base.configure:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.content_security_policy:
   types:
   - undefined
@@ -318,6 +340,9 @@ ActionController::Base.csrf_token_storage_strategy:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -344,6 +369,9 @@ ActionController::Base.csrf_token_storage_strategy=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -374,6 +402,9 @@ ActionController::Base.default_asset_host_protocol:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -399,6 +430,9 @@ ActionController::Base.default_asset_host_protocol=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -428,6 +462,9 @@ ActionController::Base.default_protect_from_forgery:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -454,6 +491,9 @@ ActionController::Base.default_protect_from_forgery=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -480,6 +520,9 @@ ActionController::Base.default_static_extension:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -505,6 +548,9 @@ ActionController::Base.default_static_extension=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -530,6 +576,9 @@ ActionController::Base.default_url_options:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -555,6 +604,9 @@ ActionController::Base.default_url_options=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -580,6 +632,9 @@ ActionController::Base.default_url_options?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -658,6 +713,9 @@ ActionController::Base.enable_fragment_cache_logging:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -683,6 +741,9 @@ ActionController::Base.enable_fragment_cache_logging=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -712,6 +773,9 @@ ActionController::Base.etag_with_template_digest:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -737,6 +801,9 @@ ActionController::Base.etag_with_template_digest=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -762,6 +829,9 @@ ActionController::Base.etag_with_template_digest?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -787,6 +857,9 @@ ActionController::Base.etaggers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -812,6 +885,9 @@ ActionController::Base.etaggers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -837,6 +913,9 @@ ActionController::Base.etaggers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -862,6 +941,9 @@ ActionController::Base.forgery_protection_origin_check:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -887,6 +969,9 @@ ActionController::Base.forgery_protection_origin_check=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -912,6 +997,9 @@ ActionController::Base.forgery_protection_strategy:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -937,6 +1025,9 @@ ActionController::Base.forgery_protection_strategy=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -971,6 +1062,9 @@ ActionController::Base.fragment_cache_keys:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -996,6 +1090,9 @@ ActionController::Base.fragment_cache_keys=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1021,6 +1118,9 @@ ActionController::Base.fragment_cache_keys?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1056,11 +1156,7 @@ ActionController::Base.helpers_path:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.57.0
-  - 0.58.2
-  - 0.60.4
-  - 0.61.0
-  - branch-castwide-master
+  - 0.62.0
 ActionController::Base.helpers_path=:
   types:
   - Array<String>
@@ -1072,11 +1168,7 @@ ActionController::Base.helpers_path=:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.57.0
-  - 0.58.2
-  - 0.60.4
-  - 0.61.0
-  - branch-castwide-master
+  - 0.62.0
 ActionController::Base.helpers_path?:
   types:
   - Boolean
@@ -1091,16 +1183,12 @@ ActionController::Base.helpers_path?:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
+  - 0.62.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base.html_safe?:
   types:
@@ -1135,6 +1223,9 @@ ActionController::Base.include_all_helpers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1160,6 +1251,9 @@ ActionController::Base.include_all_helpers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1185,6 +1279,9 @@ ActionController::Base.include_all_helpers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1222,8 +1319,13 @@ ActionController::Base.layout:
   skip: false
 ActionController::Base.log_at:
   types:
-  - undefined
-  skip: false
+  - void
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
 ActionController::Base.log_process_action:
   types:
   - undefined
@@ -1249,6 +1351,9 @@ ActionController::Base.log_warning_on_csrf_failure:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1274,6 +1379,9 @@ ActionController::Base.log_warning_on_csrf_failure=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1364,6 +1472,9 @@ ActionController::Base.per_form_csrf_tokens:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1389,6 +1500,9 @@ ActionController::Base.per_form_csrf_tokens=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1414,6 +1528,9 @@ ActionController::Base.perform_caching:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1439,14 +1556,22 @@ ActionController::Base.perform_caching=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base.permissions_policy:
   types:
-  - undefined
-  skip: false
+  - void
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
 ActionController::Base.prepend_after_action:
   types:
   - void
@@ -1485,6 +1610,10 @@ ActionController::Base.prepend_view_path:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.presence:
   types:
   - nil
@@ -1528,6 +1657,9 @@ ActionController::Base.raise_on_open_redirects:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1553,6 +1685,9 @@ ActionController::Base.raise_on_open_redirects=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1594,6 +1729,9 @@ ActionController::Base.render:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1623,6 +1761,9 @@ ActionController::Base.request_forgery_protection_token:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1648,6 +1789,9 @@ ActionController::Base.request_forgery_protection_token=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1681,6 +1825,9 @@ ActionController::Base.rescue_handlers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1706,6 +1853,9 @@ ActionController::Base.rescue_handlers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1731,6 +1881,9 @@ ActionController::Base.rescue_handlers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1764,6 +1917,9 @@ ActionController::Base.respond_to:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1789,6 +1945,8 @@ ActionController::Base.responders:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1851,7 +2009,11 @@ ActionController::Base.skip_parameter_encoding:
 ActionController::Base.subclasses:
   types:
   - Array<Class>
-  skip: false
+  skip:
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.supports_path?:
   types:
   - Boolean
@@ -1922,6 +2084,9 @@ ActionController::Base.urlsafe_csrf_tokens:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1948,6 +2113,9 @@ ActionController::Base.urlsafe_csrf_tokens=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1968,6 +2136,10 @@ ActionController::Base.use_renderer:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.use_renderers:
   types:
   - undefined
@@ -1979,6 +2151,10 @@ ActionController::Base.use_renderers:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.view_cache_dependency:
   types:
   - undefined
@@ -1994,6 +2170,10 @@ ActionController::Base.view_context_class:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.view_paths:
   types:
   - undefined
@@ -2005,6 +2185,10 @@ ActionController::Base.view_paths:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.view_paths=:
   types:
   - undefined
@@ -2016,6 +2200,10 @@ ActionController::Base.view_paths=:
   - 0.52.0
   - 0.56.0
   - 0.56.1
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base.with_options:
   types:
   - undefined
@@ -2114,6 +2302,9 @@ ActionController::Base#alert:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2139,6 +2330,9 @@ ActionController::Base#allow_forgery_protection:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2164,6 +2358,9 @@ ActionController::Base#allow_forgery_protection=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2190,7 +2387,7 @@ ActionController::Base#allow_params_authentication!:
   - branch-castwide-v0.59
 ActionController::Base#any_templates?:
   types:
-  - undefined
+  - Boolean
   skip:
   - 0.48.0
   - 0.49.0
@@ -2209,6 +2406,9 @@ ActionController::Base#any_templates?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2242,6 +2442,9 @@ ActionController::Base#authenticate_or_request_with_http_digest:
   - 0.52.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 ActionController::Base#authenticate_or_request_with_http_token:
   types:
@@ -2275,14 +2478,6 @@ ActionController::Base#authenticate_with_http_token:
   - 0.49.0
   - 0.50.0
   - 0.51.2
-  - solargraph: 0.57.0
-    rails:
-    - '7.0'
-    - '7.1'
-  - solargraph: 0.58.2
-    rails:
-    - '7.0'
-    - '7.1'
 ActionController::Base#available_action?:
   types:
   - Boolean
@@ -2386,16 +2581,11 @@ ActionController::Base#collect_mimes_from_class_level:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#combined_fragment_cache_key:
   types:
@@ -2457,6 +2647,9 @@ ActionController::Base#default_protect_from_forgery:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2483,6 +2676,9 @@ ActionController::Base#default_protect_from_forgery=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2513,6 +2709,9 @@ ActionController::Base#default_static_extension:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2538,6 +2737,9 @@ ActionController::Base#default_static_extension=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2563,6 +2765,9 @@ ActionController::Base#default_url_options:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2588,6 +2793,9 @@ ActionController::Base#default_url_options=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2613,6 +2821,9 @@ ActionController::Base#default_url_options?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2695,6 +2906,9 @@ ActionController::Base#edit_polymorphic_path:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2720,6 +2934,9 @@ ActionController::Base#edit_polymorphic_url:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2745,6 +2962,9 @@ ActionController::Base#enable_fragment_cache_logging:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2770,6 +2990,9 @@ ActionController::Base#enable_fragment_cache_logging=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2795,6 +3018,9 @@ ActionController::Base#etag_with_template_digest:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2820,6 +3046,9 @@ ActionController::Base#etag_with_template_digest=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2845,6 +3074,9 @@ ActionController::Base#etag_with_template_digest?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2870,6 +3102,9 @@ ActionController::Base#etaggers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2895,6 +3130,9 @@ ActionController::Base#etaggers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2920,6 +3158,9 @@ ActionController::Base#etaggers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2961,6 +3202,9 @@ ActionController::Base#forgery_protection_origin_check:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -2986,6 +3230,9 @@ ActionController::Base#forgery_protection_origin_check=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3011,6 +3258,9 @@ ActionController::Base#forgery_protection_strategy:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3036,6 +3286,9 @@ ActionController::Base#forgery_protection_strategy=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3074,6 +3327,9 @@ ActionController::Base#fragment_cache_keys:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3099,6 +3355,9 @@ ActionController::Base#fragment_cache_keys=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3124,6 +3383,9 @@ ActionController::Base#fragment_cache_keys?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3151,17 +3413,27 @@ ActionController::Base#handle_unverified_request:
   - 0.52.0
   - 0.57.0
   - 0.58.2
-  - 0.60.4
-  - 0.61.0
-  - branch-castwide-master
 ActionController::Base#handler_for_rescue:
   types:
   - undefined
   skip: false
 ActionController::Base#head:
   types:
-  - Boolean
-  skip: false
+  - 'true'
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
+  - 0.57.0
+  - 0.58.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 ActionController::Base#headers:
   types:
   - undefined
@@ -3173,7 +3445,7 @@ ActionController::Base#helpers:
   skip: false
 ActionController::Base#helpers_path:
   types:
-  - undefined
+  - Array<String>
   skip:
   - 0.48.0
   - 0.49.0
@@ -3185,20 +3457,16 @@ ActionController::Base#helpers_path:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
+  - 0.62.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#helpers_path=:
   types:
-  - undefined
+  - Array<String>
   skip:
   - 0.48.0
   - 0.49.0
@@ -3210,16 +3478,12 @@ ActionController::Base#helpers_path=:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
+  - 0.62.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#helpers_path?:
   types:
@@ -3235,42 +3499,17 @@ ActionController::Base#helpers_path?:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
+  - 0.62.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#hotwire_native_app?:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - Boolean
+  skip: false
 ActionController::Base#html_safe?:
   types:
   - Boolean
@@ -3287,6 +3526,9 @@ ActionController::Base#http_basic_authenticate_or_request_with:
   - 0.52.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 ActionController::Base#http_cache_forever:
   types:
@@ -3317,6 +3559,9 @@ ActionController::Base#include_all_helpers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3342,6 +3587,9 @@ ActionController::Base#include_all_helpers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3367,6 +3615,9 @@ ActionController::Base#include_all_helpers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3452,6 +3703,9 @@ ActionController::Base#locale:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3477,6 +3731,9 @@ ActionController::Base#locale=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3516,6 +3773,9 @@ ActionController::Base#log_warning_on_csrf_failure:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3541,6 +3801,9 @@ ActionController::Base#log_warning_on_csrf_failure=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3610,6 +3873,9 @@ ActionController::Base#middleware_stack:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3635,6 +3901,9 @@ ActionController::Base#middleware_stack=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3660,6 +3929,9 @@ ActionController::Base#middleware_stack?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3685,6 +3957,9 @@ ActionController::Base#mimes_for_respond_to:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3710,13 +3985,16 @@ ActionController::Base#mimes_for_respond_to=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#mimes_for_respond_to?:
   types:
-  - undefined
+  - Boolean
   skip:
   - 0.48.0
   - 0.49.0
@@ -3735,6 +4013,9 @@ ActionController::Base#mimes_for_respond_to?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3760,6 +4041,9 @@ ActionController::Base#new_polymorphic_path:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3785,6 +4069,9 @@ ActionController::Base#new_polymorphic_url:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3814,6 +4101,9 @@ ActionController::Base#notice:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3824,8 +4114,13 @@ ActionController::Base#params:
   skip: false
 ActionController::Base#params=:
   types:
-  - undefined
-  skip: false
+  - void
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
 ActionController::Base#per_form_csrf_tokens:
   types:
   - undefined
@@ -3847,6 +4142,9 @@ ActionController::Base#per_form_csrf_tokens:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3872,6 +4170,9 @@ ActionController::Base#per_form_csrf_tokens=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3897,6 +4198,9 @@ ActionController::Base#perform_caching:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3922,6 +4226,9 @@ ActionController::Base#perform_caching=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -3995,6 +4302,9 @@ ActionController::Base#raise_on_missing_translations:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4021,6 +4331,9 @@ ActionController::Base#raise_on_missing_translations=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4047,6 +4360,9 @@ ActionController::Base#raise_on_open_redirects:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4072,6 +4388,9 @@ ActionController::Base#raise_on_open_redirects=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4082,54 +4401,12 @@ ActionController::Base#read_fragment:
   skip: false
 ActionController::Base#recede_or_redirect_back_or_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#recede_or_redirect_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#redirect_back:
   types:
   - undefined
@@ -4144,54 +4421,12 @@ ActionController::Base#redirect_to:
   skip: false
 ActionController::Base#refresh_or_redirect_back_or_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#refresh_or_redirect_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#relative_url_root:
   types:
   - undefined
@@ -4227,7 +4462,7 @@ ActionController::Base#request:
   skip: false
 ActionController::Base#request=:
   types:
-  - undefined
+  - ActionDispatch::Request
   skip:
   - 0.48.0
   - 0.49.0
@@ -4255,6 +4490,9 @@ ActionController::Base#request_forgery_protection_token:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4280,6 +4518,9 @@ ActionController::Base#request_forgery_protection_token=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4343,6 +4584,9 @@ ActionController::Base#rescue_handlers:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4368,6 +4612,9 @@ ActionController::Base#rescue_handlers=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4393,6 +4640,9 @@ ActionController::Base#rescue_handlers?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4423,16 +4673,11 @@ ActionController::Base#respond_with:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.2
   - 0.59.0
-  - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#responder:
   types:
@@ -4455,6 +4700,9 @@ ActionController::Base#responder:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4480,13 +4728,16 @@ ActionController::Base#responder=:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
   - branch-castwide-v0.59
 ActionController::Base#responder?:
   types:
-  - undefined
+  - Boolean
   skip:
   - 0.48.0
   - 0.49.0
@@ -4505,6 +4756,9 @@ ActionController::Base#responder?:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -4515,9 +4769,13 @@ ActionController::Base#response:
   skip: false
 ActionController::Base#response=:
   types:
-  - undefined
-  skip: false
-  added_in: 7.1
+  - ActionDispatch::Response
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
 ActionController::Base#response_body:
   types:
   - undefined
@@ -4528,54 +4786,12 @@ ActionController::Base#response_body=:
   skip: false
 ActionController::Base#resume_or_redirect_back_or_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#resume_or_redirect_to:
   types:
-  - undefined
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.2
-  - 0.59.0
-  - 0.60.4
-  - 0.61.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  - void
+  skip: false
 ActionController::Base#route_for:
   types:
   - undefined
@@ -4837,6 +5053,10 @@ ActionController::Base#try!:
   types:
   - undefined
   skip: false
+ActionController::Base#turbo_native_app?:
+  types:
+  - Boolean
+  skip: false
 ActionController::Base#url_for:
   types:
   - undefined
@@ -4886,6 +5106,9 @@ ActionController::Base#view_paths:
   - 0.59.0
   - 0.60.4
   - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master

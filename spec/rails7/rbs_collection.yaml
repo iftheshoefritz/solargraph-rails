@@ -8,7 +8,7 @@ sources:
     # things failing after unrelated changes.
     #
     # https://github.com/ruby/gem_rbs_collection/commits/main/
-    revision: f837cc39a732ae65b886cc3ed270a5e0bdd91fea
+    revision: a3e904b19533c1e5518dec35d3ec833ac0b4a7c2
     # revision: main
     repo_dir: gems
 
