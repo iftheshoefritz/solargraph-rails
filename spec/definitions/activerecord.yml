@@ -368,6 +368,7 @@ ActiveRecord::Base.as_json:
   - 0.58.2
   - 0.60.4
   - 0.61.0
+  - 0.62.2
   - branch-castwide-master
 ActiveRecord::Base.async_count_by_sql:
   types:
@@ -2544,6 +2545,7 @@ ActiveRecord::Base.inherited:
   - 0.58.2
   - 0.60.4
   - 0.61.0
+  - 0.62.2
   - branch-castwide-master
 ActiveRecord::Base.initialize_find_by_cache:
   types:

@@ -1300,6 +1300,7 @@ ActionController::Base.inherited:
   - 0.58.2
   - 0.60.4
   - 0.61.0
+  - 0.62.2
   - branch-castwide-master
 ActionController::Base.instance_values:
   types:
