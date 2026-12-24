@@ -1,10 +1,24 @@
 ---
 Rails::Application.<=>:
   types:
-  - Integer
+  - "-1"
+  - '0'
+  - '1'
   - nil
   skip:
   - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
+  - 0.57.0
+  - 0.58.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.abstract_railtie?:
   types:
   - Boolean
@@ -139,7 +153,10 @@ Rails::Application.define_callbacks:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.56.2
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.delegate:
   types:
   - undefined
@@ -158,13 +175,8 @@ Rails::Application.descendants:
   skip: false
 Rails::Application.duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Rails::Application.eager_load!:
   types:
   - undefined
@@ -177,17 +189,18 @@ Rails::Application.eager_load!:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -223,25 +236,16 @@ Rails::Application.generators:
   skip: false
 Rails::Application.html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Rails::Application.in?:
   types:
   - Boolean
   skip: false
 Rails::Application.inherited:
   types:
-  - undefined
-  skip:
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - void
+  skip: false
 Rails::Application.initializer:
   types:
   - undefined
@@ -254,20 +258,17 @@ Rails::Application.initializer:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Rails::Application.initializers:
   types:
@@ -281,20 +282,17 @@ Rails::Application.initializers:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Rails::Application.initializers_chain:
   types:
@@ -308,24 +306,21 @@ Rails::Application.initializers_chain:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Rails::Application.initializers_for:
   types:
-  - undefined
+  - Rails::Initializable::Collection
   skip:
   - 0.48.0
   - 0.49.0
@@ -335,20 +330,17 @@ Rails::Application.initializers_for:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Rails::Application.instance:
   types:
@@ -417,7 +409,10 @@ Rails::Application.normalize_callback_params:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.56.2
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.presence:
   types:
   - nil
@@ -471,7 +466,10 @@ Rails::Application.reset_callbacks:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.56.2
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.runner:
   types:
   - undefined
@@ -491,7 +489,10 @@ Rails::Application.set_callback:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.56.2
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.silence_redefinition_of_method:
   types:
   - undefined
@@ -507,7 +508,10 @@ Rails::Application.skip_callback:
   - 0.52.0
   - 0.56.0
   - 0.56.1
-  - 0.56.2
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 Rails::Application.subclasses:
   types:
   - Array<Class>
@@ -563,7 +567,7 @@ Rails::Application.with_options:
   skip: false
 Rails::Application.yaml_tag:
   types:
-  - undefined
+  - String
   skip:
   - 0.48.0
   - 0.49.0
@@ -573,17 +577,18 @@ Rails::Application.yaml_tag:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -642,8 +647,13 @@ Rails::Application#config_for:
   skip: false
 Rails::Application#configure:
   types:
-  - undefined
-  skip: false
+  - void
+  skip:
+  - 0.48.0
+  - 0.49.0
+  - 0.50.0
+  - 0.51.2
+  - 0.52.0
 Rails::Application#console:
   types:
   - undefined
@@ -681,17 +691,18 @@ Rails::Application#default_url_options:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -708,17 +719,18 @@ Rails::Application#default_url_options=:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -730,13 +742,8 @@ Rails::Application#deprecators:
   added_in: 7.1
 Rails::Application#duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Rails::Application#eager_load!:
   types:
   - undefined
@@ -766,17 +773,18 @@ Rails::Application#engine_name:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -808,16 +816,12 @@ Rails::Application#helpers_paths:
   skip: false
 Rails::Application#html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Rails::Application#importmap:
   types:
-  - undefined
+  - Importmap::Map
+  - nil
   skip:
   - 0.48.0
   - 0.49.0
@@ -827,24 +831,19 @@ Rails::Application#importmap:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
-  - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
+  added_in: 8.0
 Rails::Application#importmap=:
   types:
-  - undefined
+  - Importmap::Map
+  - nil
   skip:
   - 0.48.0
   - 0.49.0
@@ -854,21 +853,15 @@ Rails::Application#importmap=:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
-  - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
+  added_in: 8.0
 Rails::Application#in?:
   types:
   - Boolean
@@ -907,7 +900,7 @@ Rails::Application#isolate_namespace:
   skip: false
 Rails::Application#isolated?:
   types:
-  - undefined
+  - Boolean
   skip:
   - 0.48.0
   - 0.49.0
@@ -917,17 +910,18 @@ Rails::Application#isolated?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -981,17 +975,18 @@ Rails::Application#middleware:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1021,17 +1016,18 @@ Rails::Application#paths:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1066,17 +1062,18 @@ Rails::Application#railtie_name:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1129,17 +1126,18 @@ Rails::Application#root:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master

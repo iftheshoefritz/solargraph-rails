@@ -101,13 +101,8 @@ Hash.descendants:
   skip: false
 Hash.duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Hash.from_trusted_xml:
   types:
   - undefined
@@ -118,13 +113,8 @@ Hash.from_xml:
   skip: false
 Hash.html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Hash.in?:
   types:
   - Boolean
@@ -306,11 +296,10 @@ Hash#deep_stringify_keys:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.alpha
 Hash#deep_stringify_keys!:
   types:
-  - Hash{String => undefined}
+  - self
   skip:
   - 0.48.0
   - 0.49.0
@@ -320,24 +309,17 @@ Hash#deep_stringify_keys!:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
-  - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Hash#deep_symbolize_keys:
   types:
-  - Hash{Symbol, undefined}
+  - Hash{Symbol => undefined}
   skip:
   - 0.48.0
   - 0.49.0
@@ -347,24 +329,17 @@ Hash#deep_symbolize_keys:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
-  - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Hash#deep_symbolize_keys!:
   types:
-  - Hash{Symbol, undefined}
+  - self
   skip:
   - 0.48.0
   - 0.49.0
@@ -374,20 +349,13 @@ Hash#deep_symbolize_keys!:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
-  - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
-  - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 Hash#deep_transform_keys:
   types:
@@ -407,13 +375,8 @@ Hash#deep_transform_values!:
   skip: false
 Hash#duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Hash#except!:
   types:
   - undefined
@@ -436,13 +399,8 @@ Hash#extractable_options?:
   skip: false
 Hash#html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 Hash#in?:
   types:
   - Boolean
@@ -554,7 +512,7 @@ Hash#stringify_keys!:
   - 0.52.0
 Hash#sum:
   types:
-  - Array
+  - Array(generic<K>, generic<V>)
   - Integer
   - generic<T>
   - generic<U>

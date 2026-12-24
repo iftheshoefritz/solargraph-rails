@@ -8,6 +8,7 @@ require_relative 'solargraph/rails/schema'
 require_relative 'solargraph/rails/annotate'
 require_relative 'solargraph/rails/autoload'
 require_relative 'solargraph/rails/model'
+require_relative 'solargraph/rails/query_generics'
 require_relative 'solargraph/rails/devise'
 require_relative 'solargraph/rails/walker'
 require_relative 'solargraph/rails/rails_api'
@@ -16,6 +17,9 @@ require_relative 'solargraph/rails/storage'
 require_relative 'solargraph/rails/puma'
 require_relative 'solargraph/rails/importmap'
 require_relative 'solargraph/rails/debug'
+require_relative 'solargraph/rails/engine'
+require_relative 'solargraph/rails/load_hooks'
+require_relative 'solargraph/rails/mounted_helpers'
 require_relative 'solargraph/rails/version'
 
 module Solargraph
@@ -25,7 +29,7 @@ module Solargraph
     end
 
     class Convention < Solargraph::Convention::Base
-      # @param yard_map [Solargraph::DocMap]
+      # @param yard_map [Object, nil] YardMap, DocMap or nil, depending on the Solargraph version
       #
       # @return [Solargraph::Environ]
       def global(yard_map)
@@ -34,7 +38,7 @@ module Solargraph
         )
       rescue => error
         Solargraph.logger.warn(
-          error.message + "\n" + error.backtrace.join("\n")
+          error.message + "\n" + Array(error.backtrace).join("\n")
         )
         EMPTY_ENVIRON
       end
@@ -56,7 +60,7 @@ module Solargraph
         Puma.instance.add_dsl(environ, basename)
         Importmap.instance.add_dsl(environ, basename)
 
-        return environ unless ns
+        return environ unless ns.is_a?(Solargraph::Pin::Namespace)
 
         pins += run_feature { Schema.instance.process(source_map, ns) }
         pins += run_feature { Annotate.instance.process(source_map, ns) }
@@ -72,6 +76,30 @@ module Solargraph
         environ
       end
 
+      # @param root [String] the gem's root directory
+      # @param require_paths [Array<String>] the gem's require paths, relative to root
+      # @return [Array<String>] paths inside the gem, relative to root, to map beyond require_paths
+      def extra_source_paths(root:, require_paths:, **)
+        Engine.instance.extra_source_paths(root: root, require_paths: require_paths)
+      rescue => error
+        Solargraph.logger.warn(error.full_message(highlight: false))
+        []
+      end
+
+      # @param api_map [Solargraph::ApiMap]
+      # @param rooted_tag [String]
+      # @param scope [Symbol]
+      # @param _visibility [Array<Symbol>]
+      # @param _deep [Boolean]
+      # @param _skip [Set<String>]
+      # @param _no_core [Boolean]
+      #
+      # @return [Solargraph::Environ]
+      def object(api_map, rooted_tag, scope, _visibility, _deep, _skip, _no_core)
+        pins = run_feature { MountedHelpers.instance.object(api_map, rooted_tag, scope) }
+        pins.empty? ? EMPTY_ENVIRON : Solargraph::Environ.new(pins: pins)
+      end
+
       private
 
       # @yieldreturn [Array<Solargraph::Pin::Base>]
@@ -81,7 +109,7 @@ module Solargraph
         yield
       rescue => error
         Solargraph.logger.warn(
-          error.message + "\n" + error.backtrace.join("\n")
+          error.message + "\n" + Array(error.backtrace).join("\n")
         )
         []
       end
@@ -90,3 +118,4 @@ module Solargraph
 end
 
 Solargraph::Convention.register(Solargraph::Rails::Convention)
+Solargraph::Rails::LoadHooks.register

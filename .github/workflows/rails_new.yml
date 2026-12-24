@@ -40,7 +40,7 @@ jobs:
           ruby-version: ${{ matrix.versions.ruby }}
           bundler: Gemfile.lock
           bundler-cache: true
-          cache-version: ${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}.${{ matrix.versions.rails-minor }}-2025-09-09
+          cache-version: ${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}.${{ matrix.versions.rails-minor }}-2026-10-18-01
         env:
           MATRIX_RAILS_MAJOR_VERSION: ${{ matrix.versions.rails-major }}
           MATRIX_RAILS_VERSION: ${{ matrix.versions.rails-major }}.${{ matrix.versions.rails-minor }}
@@ -53,12 +53,12 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           key: |
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}--${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-${{ hashFiles('Gemfile.lock') }}
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}--${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-${{ hashFiles('Gemfile.lock') }}
           restore-keys: |
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-${{ matrix.versions.rails-minor }}-
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-${{ matrix.versions.rails-minor }}-
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}-
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-
           path: |
             /home/runner/.cache/solargraph
 
@@ -87,6 +87,62 @@ jobs:
           bundle exec solargraph config
           yq -yi '.plugins += ["solargraph-rails"]' .solargraph.yml
 
+          # Skipped while solargraph reports 0.60.3: castwide/solargraph#1279 (ENV) and #1288 (yieldreceiver pins).
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.60.3" ]; then
+            yq -yi '.exclude += ["config/boot.rb", "config/puma.rb", "config/environments/*.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
+          # Skipped while solargraph reports 0.60.4.
+          #
+          # config/puma.rb: "Unresolved call to >" -- Integer("5") infers
+          # Integer, nil because RBS interfaces are matched nominally.
+          # https://github.com/castwide/solargraph/pull/1266
+          #
+          # config/routes.rb: "Unresolved call to get" -- get reaches the
+          # block only through the plugin cross-file @yieldreceiver stub on
+          # ActionDispatch::Routing::RouteSet#draw.
+          # https://github.com/castwide/solargraph/pull/1288
+          #
+          # db/*_schema.rb: "Unresolved call to create_table" -- the block
+          # self type on ActiveRecord::Schema.define is dropped.
+          # https://github.com/castwide/solargraph/pull/1335
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.60.4" ]; then
+            yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
+          # Skipped while solargraph reports 0.61.0.
+          #
+          # config/puma.rb: "Unresolved call to >" -- Integer("5") infers
+          # Integer, nil because RBS interfaces are matched nominally.
+          # https://github.com/castwide/solargraph/pull/1266
+          #
+          # config/routes.rb: "Unresolved call to get" -- get reaches the
+          # block only through the plugin cross-file @yieldreceiver stub on
+          # ActionDispatch::Routing::RouteSet#draw.
+          # https://github.com/castwide/solargraph/pull/1288
+          #
+          # db/*_schema.rb: "Unresolved call to create_table" -- the block
+          # self type on ActiveRecord::Schema.define is dropped.
+          # https://github.com/castwide/solargraph/pull/1335
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.61.0" ]; then
+            yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
+          # Skipped while solargraph reports 0.62.0, for the same reasons.
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.62.0" ]; then
+            yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
+          # Skipped while solargraph reports 0.62.1, for the same reasons.
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.62.1" ]; then
+            yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
+          # Skipped while solargraph reports 0.62.2, for the same reasons.
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.62.2" ]; then
+            yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
           bundle exec solargraph typecheck --level strong
         env:
           MATRIX_RAILS_MAJOR_VERSION: ${{ matrix.versions.rails-major }}
@@ -97,6 +153,6 @@ jobs:
         uses: actions/cache/save@v4
         with:
           key: |
-            2025-09-09-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}--${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-${{ hashFiles('Gemfile.lock') }}
+            2026-10-18-01-${{ runner.os }}-dot-cache-${{ matrix.solargraph-version }}-${{ matrix.versions.rails-major }}--${{ matrix.versions.rails-minor }}-${{ hashFiles('spec/**/Gemfile.lock') }}-${{ hashFiles('Gemfile.lock') }}
           path: |
             /home/runner/.cache/solargraph

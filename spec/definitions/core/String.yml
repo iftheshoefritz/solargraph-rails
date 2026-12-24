@@ -101,22 +101,12 @@ String.descendants:
   skip: false
 String.duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 String.html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 String.in?:
   types:
   - Boolean
@@ -253,9 +243,15 @@ String#acts_like_string?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 String#as_json:
   types:
-  - String
+  - self
   skip: false
 String#at:
   types:
@@ -264,12 +260,7 @@ String#at:
 String#blank?:
   types:
   - Boolean
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  skip: false
 String#camelcase:
   types:
   - String
@@ -347,13 +338,8 @@ String#downcase_first:
   - 0.52.0
 String#duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 String#exclude?:
   types:
   - Boolean
@@ -370,20 +356,17 @@ String#ext:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 String#first:
   types:
@@ -413,13 +396,8 @@ String#html_safe:
   - 0.52.0
 String#html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 String#humanize:
   types:
   - String
@@ -501,20 +479,17 @@ String#pathmap:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 String#pluralize:
   types:

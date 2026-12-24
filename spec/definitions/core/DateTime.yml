@@ -58,18 +58,15 @@ DateTime.beginning_of_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.beginning_of_week=:
   types:
   - undefined
@@ -77,18 +74,15 @@ DateTime.beginning_of_week=:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.beginning_of_week_default:
   types:
   - undefined
@@ -96,18 +90,15 @@ DateTime.beginning_of_week_default:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.beginning_of_week_default=:
   types:
   - undefined
@@ -115,18 +106,15 @@ DateTime.beginning_of_week_default=:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.blank?:
   types:
   - Boolean
@@ -185,13 +173,8 @@ DateTime.descendants:
   skip: false
 DateTime.duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 DateTime.find_beginning_of_week!:
   types:
   - undefined
@@ -199,27 +182,19 @@ DateTime.find_beginning_of_week!:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 DateTime.in?:
   types:
   - Boolean
@@ -338,18 +313,15 @@ DateTime.tomorrow:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime.try:
   types:
   - undefined
@@ -369,77 +341,29 @@ DateTime.yesterday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#+:
   types:
   - self
-  skip:
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  skip: false
 DateTime#-:
   types:
+  - Rational
   - self
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  skip: false
 DateTime#<=>:
   types:
-  - '-1'
+  - "-1"
   - '0'
   - '1'
-  - 'Integer'
   - nil
   skip:
   - 0.48.0
@@ -447,20 +371,10 @@ DateTime#<=>:
   - 0.50.0
   - 0.51.2
   - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
+  - 0.60.4
+  - 0.61.0
+  - 0.62.1
+  - 0.62.2
   - branch-castwide-master
 DateTime#acts_like?:
   types:
@@ -475,6 +389,14 @@ DateTime#acts_like_date?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
+  - 0.57.0
+  - 0.58.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 DateTime#acts_like_time?:
   types:
   - 'true'
@@ -484,6 +406,14 @@ DateTime#acts_like_time?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
+  - 0.57.0
+  - 0.58.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 DateTime#advance:
   types:
   - undefined
@@ -495,18 +425,15 @@ DateTime#after?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#ago:
   types:
   - undefined
@@ -523,18 +450,15 @@ DateTime#all_day:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#all_month:
   types:
   - Range
@@ -547,18 +471,15 @@ DateTime#all_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#all_quarter:
   types:
   - Range
@@ -571,18 +492,15 @@ DateTime#all_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#all_week:
   types:
   - Range
@@ -595,18 +513,15 @@ DateTime#all_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#all_year:
   types:
   - Range
@@ -619,44 +534,19 @@ DateTime#all_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#as_json:
   types:
   - String
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
+  skip: false
 DateTime#at_beginning_of_day:
   types:
   - undefined
@@ -676,18 +566,15 @@ DateTime#at_beginning_of_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_beginning_of_quarter:
   types:
   - undefined
@@ -695,18 +582,15 @@ DateTime#at_beginning_of_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_beginning_of_week:
   types:
   - undefined
@@ -714,18 +598,15 @@ DateTime#at_beginning_of_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_beginning_of_year:
   types:
   - undefined
@@ -733,18 +614,15 @@ DateTime#at_beginning_of_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_end_of_day:
   types:
   - undefined
@@ -764,18 +642,15 @@ DateTime#at_end_of_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_end_of_quarter:
   types:
   - undefined
@@ -783,18 +658,15 @@ DateTime#at_end_of_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_end_of_week:
   types:
   - undefined
@@ -802,18 +674,15 @@ DateTime#at_end_of_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_end_of_year:
   types:
   - undefined
@@ -821,18 +690,15 @@ DateTime#at_end_of_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#at_midday:
   types:
   - undefined
@@ -856,18 +722,15 @@ DateTime#before?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#beginning_of_day:
   types:
   - undefined
@@ -887,18 +750,15 @@ DateTime#beginning_of_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#beginning_of_quarter:
   types:
   - undefined
@@ -906,18 +766,15 @@ DateTime#beginning_of_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#beginning_of_week:
   types:
   - undefined
@@ -925,18 +782,15 @@ DateTime#beginning_of_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#beginning_of_year:
   types:
   - undefined
@@ -944,18 +798,15 @@ DateTime#beginning_of_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#blank?:
   types:
   - 'false'
@@ -965,6 +816,14 @@ DateTime#blank?:
   - 0.50.0
   - 0.51.2
   - 0.52.0
+  - 0.57.0
+  - 0.58.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
+  - branch-castwide-master
 DateTime#change:
   types:
   - undefined
@@ -975,32 +834,9 @@ DateTime#class_eval:
   skip: false
 DateTime#compare_with_coercion:
   types:
-  - "-1"
-  - '0'
-  - '1'
+  - Integer
   - nil
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
-  - 0.55.alpha
-  - 0.56.0
-  - 0.56.1
-  - 0.56.2
-  - 0.56.2-post
-  - 0.56.alpha
-  - 0.57.0
-  - 0.57.alpha
-  - 0.58.0
-  - 0.58.1
-  - 0.58.2
-  - 0.59.0
-  - branch-2025-09-22
-  - branch-better_signature_combination
-  - branch-castwide-master
-  - branch-castwide-v0.59
+  skip: false
 DateTime#days_ago:
   types:
   - undefined
@@ -1008,18 +844,15 @@ DateTime#days_ago:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#days_since:
   types:
   - undefined
@@ -1027,18 +860,15 @@ DateTime#days_since:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#days_to_week_start:
   types:
   - undefined
@@ -1046,31 +876,23 @@ DateTime#days_to_week_start:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#deep_dup:
   types:
   - undefined
   skip: false
 DateTime#duplicable?:
   types:
-  - 'true'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 DateTime#end_of_day:
   types:
   - undefined
@@ -1090,18 +912,15 @@ DateTime#end_of_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#end_of_quarter:
   types:
   - undefined
@@ -1109,18 +928,15 @@ DateTime#end_of_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#end_of_week:
   types:
   - undefined
@@ -1128,18 +944,15 @@ DateTime#end_of_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#end_of_year:
   types:
   - undefined
@@ -1147,18 +960,15 @@ DateTime#end_of_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#formatted_offset:
   types:
   - undefined
@@ -1170,18 +980,15 @@ DateTime#future?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#getgm:
   types:
   - undefined
@@ -1200,13 +1007,8 @@ DateTime#gmtime:
   skip: false
 DateTime#html_safe?:
   types:
-  - 'false'
-  skip:
-  - 0.48.0
-  - 0.49.0
-  - 0.50.0
-  - 0.51.2
-  - 0.52.0
+  - Boolean
+  skip: false
 DateTime#in:
   types:
   - undefined
@@ -1228,18 +1030,15 @@ DateTime#in_time_zone:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#infinite?:
   types:
   - Boolean
@@ -1247,18 +1046,15 @@ DateTime#infinite?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   - branch-castwide-v0.59
 DateTime#inspect:
   types:
@@ -1279,18 +1075,15 @@ DateTime#last_month:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#last_quarter:
   types:
   - undefined
@@ -1298,18 +1091,15 @@ DateTime#last_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#last_week:
   types:
   - undefined
@@ -1317,18 +1107,15 @@ DateTime#last_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#last_weekday:
   types:
   - undefined
@@ -1336,18 +1123,15 @@ DateTime#last_weekday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#last_year:
   types:
   - undefined
@@ -1355,18 +1139,15 @@ DateTime#last_year:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#localtime:
   types:
   - undefined
@@ -1390,18 +1171,15 @@ DateTime#minus_with_duration:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#monday:
   types:
   - undefined
@@ -1409,18 +1187,15 @@ DateTime#monday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#months_ago:
   types:
   - undefined
@@ -1428,18 +1203,15 @@ DateTime#months_ago:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#months_since:
   types:
   - undefined
@@ -1447,18 +1219,15 @@ DateTime#months_since:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#next_day?:
   types:
   - Boolean
@@ -1466,18 +1235,15 @@ DateTime#next_day?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#next_occurring:
   types:
   - undefined
@@ -1485,18 +1251,15 @@ DateTime#next_occurring:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#next_quarter:
   types:
   - undefined
@@ -1504,18 +1267,15 @@ DateTime#next_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#next_week:
   types:
   - undefined
@@ -1523,18 +1283,15 @@ DateTime#next_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#next_weekday:
   types:
   - undefined
@@ -1542,18 +1299,15 @@ DateTime#next_weekday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#noon:
   types:
   - undefined
@@ -1569,18 +1323,15 @@ DateTime#on_weekday?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#on_weekend?:
   types:
   - Boolean
@@ -1588,18 +1339,15 @@ DateTime#on_weekend?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#past?:
   types:
   - Boolean
@@ -1607,18 +1355,15 @@ DateTime#past?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#plus_with_duration:
   types:
   - undefined
@@ -1626,18 +1371,15 @@ DateTime#plus_with_duration:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#presence:
   types:
   - nil
@@ -1659,18 +1401,15 @@ DateTime#prev_day?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#prev_occurring:
   types:
   - undefined
@@ -1678,18 +1417,15 @@ DateTime#prev_occurring:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#prev_quarter:
   types:
   - undefined
@@ -1697,18 +1433,15 @@ DateTime#prev_quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#prev_week:
   types:
   - undefined
@@ -1716,18 +1449,15 @@ DateTime#prev_week:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#prev_weekday:
   types:
   - undefined
@@ -1735,18 +1465,15 @@ DateTime#prev_weekday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#quarter:
   types:
   - undefined
@@ -1754,18 +1481,15 @@ DateTime#quarter:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
   added_in: 7.1
 DateTime#readable_inspect:
   types:
@@ -1794,18 +1518,15 @@ DateTime#sunday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#to_f:
   types:
   - undefined
@@ -1855,18 +1576,15 @@ DateTime#today?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#tomorrow:
   types:
   - undefined
@@ -1874,18 +1592,15 @@ DateTime#tomorrow:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#tomorrow?:
   types:
   - Boolean
@@ -1893,18 +1608,15 @@ DateTime#tomorrow?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#try:
   types:
   - undefined
@@ -1941,17 +1653,18 @@ DateTime#utc_to_local_returns_utc_offset_times:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
-  - 0.59.0.dev.1
-  - 0.59.0.dev.2
+  - 0.60.4
+  - 0.61.0
+  - 0.62.0
+  - 0.62.1
+  - 0.62.2
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1963,18 +1676,15 @@ DateTime#weeks_ago:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#weeks_since:
   types:
   - undefined
@@ -1982,18 +1692,15 @@ DateTime#weeks_since:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#with_options:
   types:
   - undefined
@@ -2005,18 +1712,15 @@ DateTime#years_ago:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#years_since:
   types:
   - undefined
@@ -2024,18 +1728,15 @@ DateTime#years_since:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#yesterday:
   types:
   - undefined
@@ -2043,18 +1744,15 @@ DateTime#yesterday:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
 DateTime#yesterday?:
   types:
   - Boolean
@@ -2062,15 +1760,12 @@ DateTime#yesterday?:
   - 0.55.alpha
   - 0.56.0
   - 0.56.1
-  - 0.56.2
   - 0.56.2-post
   - 0.56.alpha
   - 0.57.0
   - 0.57.alpha
   - 0.58.0
-  - 0.58.1
   - 0.58.2
   - 0.59.0
   - branch-2025-09-22
   - branch-better_signature_combination
-  - branch-castwide-master
