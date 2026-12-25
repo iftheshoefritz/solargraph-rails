@@ -4521,6 +4521,7 @@ ActiveRecord::Base.table_name:
     - '8.0'
   - 0.60.4
   - 0.61.0
+  - branch-castwide-master
 ActiveRecord::Base.table_name=:
   types:
   - undefined
