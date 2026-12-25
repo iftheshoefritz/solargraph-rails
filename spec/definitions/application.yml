@@ -156,6 +156,7 @@ Rails::Application.define_callbacks:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.delegate:
   types:
@@ -201,6 +202,7 @@ Rails::Application.eager_load!:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -412,6 +414,7 @@ Rails::Application.normalize_callback_params:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.presence:
   types:
@@ -469,6 +472,7 @@ Rails::Application.reset_callbacks:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.runner:
   types:
@@ -492,6 +496,7 @@ Rails::Application.set_callback:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.silence_redefinition_of_method:
   types:
@@ -511,6 +516,7 @@ Rails::Application.skip_callback:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.subclasses:
   types:
@@ -589,6 +595,7 @@ Rails::Application.yaml_tag:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -703,6 +710,7 @@ Rails::Application#default_url_options:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -731,6 +739,7 @@ Rails::Application#default_url_options=:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -785,6 +794,7 @@ Rails::Application#engine_name:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -922,6 +932,7 @@ Rails::Application#isolated?:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -987,6 +998,7 @@ Rails::Application#middleware:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1028,6 +1040,7 @@ Rails::Application#paths:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1074,6 +1087,7 @@ Rails::Application#railtie_name:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1138,6 +1152,7 @@ Rails::Application#root:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master

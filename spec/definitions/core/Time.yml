@@ -933,6 +933,7 @@ Time#utc_to_local_returns_utc_offset_times:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
