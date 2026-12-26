@@ -143,6 +143,13 @@ jobs:
             yq -yi '.exclude += ["config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
           fi
 
+          # Skipped while solargraph reports 0.63.0: with solargraph-rails
+          # installed from a path, gem constants such as Rails do not resolve.
+          # https://github.com/castwide/solargraph/pull/1527
+          if [ "$(bundle exec ruby -e 'require "solargraph"; print Solargraph::VERSION')" = "0.63.0" ]; then
+            yq -yi '.exclude += ["Rakefile", "app/channels/application_cable/*.rb", "app/controllers/application_controller.rb", "app/jobs/application_job.rb", "app/mailers/application_mailer.rb", "app/models/application_record.rb", "config/application.rb", "config/environment.rb", "config/environments/*.rb", "config/importmap.rb", "config/initializers/assets.rb", "config/initializers/filter_parameter_logging.rb", "config/puma.rb", "config/routes.rb", "db/*_schema.rb"]' .solargraph.yml
+          fi
+
           bundle exec solargraph typecheck --level strong
         env:
           MATRIX_RAILS_MAJOR_VERSION: ${{ matrix.versions.rails-major }}
