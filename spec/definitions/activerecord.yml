@@ -1148,6 +1148,8 @@ ActiveRecord::Base.create!:
   - 0.62.1
   - 0.62.2
   - branch-castwide-master
+  unstable:
+  - 0.63.0
 ActiveRecord::Base.create_or_find_by:
   types:
   - undefined
@@ -2958,6 +2960,8 @@ ActiveRecord::Base.new:
   - 0.62.1
   - 0.62.2
   - branch-castwide-master
+  unstable:
+  - 0.63.0
 ActiveRecord::Base.next_sequence_value:
   types:
   - undefined
@@ -4531,6 +4535,8 @@ ActiveRecord::Base.table_name:
   - 0.60.4
   - 0.63.0
   - branch-castwide-master
+  unstable:
+  - 0.63.0
 ActiveRecord::Base.table_name=:
   types:
   - undefined

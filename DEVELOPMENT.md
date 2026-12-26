@@ -88,6 +88,18 @@ ActionController::Base#authenticate_with_http_token:
 A `rails:` list that covers them all collapses back to a bare version.
 On 0.60 and later a failure adds a bare version and a pass removes it outright.
 
+An `unstable:` list, in the same forms as `skip:`, names Solargraph versions on which an entry's result changes from run to run (for example with an empty or a filled cache).
+On those versions the specs check nothing for the entry and count it as skipped, and `FORCE_UPDATE` leaves its `skip:` and `types:` as they are.
+Scripts rewrite these files without their comments, so cite the Solargraph issue in the commit message instead.
+
+```yaml
+ActiveRecord::Base.new:
+  types:
+  - self
+  unstable:
+  - 0.63.0
+```
+
 To add a version, add it to the `solargraph-version` matrix in `.github/workflows/test.yml` (plus Ruby `exclude` entries if its `required_ruby_version` rules some out), then record its skips with the update run:
 
 ```

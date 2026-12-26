@@ -56,14 +56,17 @@ files.each do |path|
     next unless entry.is_a?(Hash)
 
     # @type [Array<String, Hash{String => String, Array<String>}>]
+    unstable = entry["unstable"]
+    unstable_changed = unstable.is_a?(Array) && unstable.reject! { |item| skip_version(item) == version }
+    entry.delete("unstable") if unstable_changed && unstable.empty?
+
+    # @type [Array<String, Hash{String => String, Array<String>}>]
     skip = entry["skip"]
-    next unless skip.is_a?(Array)
-    next unless skip.reject! { |item| skip_version(item) == version }
-
+    skip_changed = skip.is_a?(Array) && skip.reject! { |item| skip_version(item) == version }
     # Same shape spec/definitions.rb#remove_skip leaves behind
-    entry["skip"] = false if skip.empty?
+    entry["skip"] = false if skip_changed && skip.empty?
 
-    file_entries_changed += 1
+    file_entries_changed += 1 if skip_changed || unstable_changed
   end
 
   next if file_entries_changed.zero?
