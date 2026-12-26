@@ -27,7 +27,7 @@ module Solargraph
           delegate_node = Util.extract_option(ast, :to)
           next unless delegate_node
 
-          chain = if delegate_node.type == :sym
+          chain = if %i[sym str].include?(delegate_node.type)
             # `delegate ..., to: :bar` means call the #bar method to get the delegate object
             call = Solargraph::Source::Chain::Call.new(delegate_node.children[0].to_s)
             Solargraph::Source::Chain.new([call], delegate_node)
@@ -40,9 +40,9 @@ module Solargraph
 
           prefix = nil
           if prefix_node
-            if prefix_node.type == :sym
+            if %i[sym str].include?(prefix_node.type)
               prefix = prefix_node.children[0]
-            elsif prefix_node.type == :true && delegate_node.type == :sym
+            elsif prefix_node.type == :true && %i[sym str].include?(delegate_node.type)
               prefix = delegate_node.children[0]
             end
           end
