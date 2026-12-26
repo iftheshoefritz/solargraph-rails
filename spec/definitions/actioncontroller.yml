@@ -74,7 +74,6 @@ ActionController::Base.allow_forgery_protection:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -103,7 +102,6 @@ ActionController::Base.allow_forgery_protection=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -345,7 +343,6 @@ ActionController::Base.csrf_token_storage_strategy:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -375,7 +372,6 @@ ActionController::Base.csrf_token_storage_strategy=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -409,7 +405,6 @@ ActionController::Base.default_asset_host_protocol:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -438,7 +433,6 @@ ActionController::Base.default_asset_host_protocol=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -471,7 +465,6 @@ ActionController::Base.default_protect_from_forgery:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -501,7 +494,6 @@ ActionController::Base.default_protect_from_forgery=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -531,7 +523,6 @@ ActionController::Base.default_static_extension:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -560,7 +551,6 @@ ActionController::Base.default_static_extension=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -589,7 +579,6 @@ ActionController::Base.default_url_options:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -618,7 +607,6 @@ ActionController::Base.default_url_options=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -647,7 +635,6 @@ ActionController::Base.default_url_options?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -729,7 +716,6 @@ ActionController::Base.enable_fragment_cache_logging:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -758,7 +744,6 @@ ActionController::Base.enable_fragment_cache_logging=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -791,7 +776,6 @@ ActionController::Base.etag_with_template_digest:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -820,7 +804,6 @@ ActionController::Base.etag_with_template_digest=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -849,7 +832,6 @@ ActionController::Base.etag_with_template_digest?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -878,7 +860,6 @@ ActionController::Base.etaggers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -907,7 +888,6 @@ ActionController::Base.etaggers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -936,7 +916,6 @@ ActionController::Base.etaggers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -965,7 +944,6 @@ ActionController::Base.forgery_protection_origin_check:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -994,7 +972,6 @@ ActionController::Base.forgery_protection_origin_check=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1023,7 +1000,6 @@ ActionController::Base.forgery_protection_strategy:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1052,7 +1028,6 @@ ActionController::Base.forgery_protection_strategy=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1090,7 +1065,6 @@ ActionController::Base.fragment_cache_keys:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1119,7 +1093,6 @@ ActionController::Base.fragment_cache_keys=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1148,7 +1121,6 @@ ActionController::Base.fragment_cache_keys?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1254,7 +1226,6 @@ ActionController::Base.include_all_helpers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1283,7 +1254,6 @@ ActionController::Base.include_all_helpers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1312,7 +1282,6 @@ ActionController::Base.include_all_helpers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1374,7 +1343,6 @@ ActionController::Base.log_warning_on_csrf_failure:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1403,7 +1371,6 @@ ActionController::Base.log_warning_on_csrf_failure=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1497,7 +1464,6 @@ ActionController::Base.per_form_csrf_tokens:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1526,7 +1492,6 @@ ActionController::Base.per_form_csrf_tokens=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1555,7 +1520,6 @@ ActionController::Base.perform_caching:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1584,7 +1548,6 @@ ActionController::Base.perform_caching=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1687,7 +1650,6 @@ ActionController::Base.raise_on_open_redirects:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1716,7 +1678,6 @@ ActionController::Base.raise_on_open_redirects=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1761,7 +1722,6 @@ ActionController::Base.render:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1794,7 +1754,6 @@ ActionController::Base.request_forgery_protection_token:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1823,7 +1782,6 @@ ActionController::Base.request_forgery_protection_token=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1860,7 +1818,6 @@ ActionController::Base.rescue_handlers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1889,7 +1846,6 @@ ActionController::Base.rescue_handlers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1918,7 +1874,6 @@ ActionController::Base.rescue_handlers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1955,7 +1910,6 @@ ActionController::Base.respond_to:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1983,7 +1937,6 @@ ActionController::Base.responders:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.1
   - 0.62.2
   - branch-2025-09-22
@@ -2123,7 +2076,6 @@ ActionController::Base.urlsafe_csrf_tokens:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2153,7 +2105,6 @@ ActionController::Base.urlsafe_csrf_tokens=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2348,7 +2299,6 @@ ActionController::Base#alert:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2377,7 +2327,6 @@ ActionController::Base#allow_forgery_protection:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2406,7 +2355,6 @@ ActionController::Base#allow_forgery_protection=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2455,7 +2403,6 @@ ActionController::Base#any_templates?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2492,7 +2439,6 @@ ActionController::Base#authenticate_or_request_with_http_digest:
   - 0.51.2
   - 0.52.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2698,7 +2644,6 @@ ActionController::Base#default_protect_from_forgery:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2728,7 +2673,6 @@ ActionController::Base#default_protect_from_forgery=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2762,7 +2706,6 @@ ActionController::Base#default_static_extension:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2791,7 +2734,6 @@ ActionController::Base#default_static_extension=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2820,7 +2762,6 @@ ActionController::Base#default_url_options:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2849,7 +2790,6 @@ ActionController::Base#default_url_options=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2878,7 +2818,6 @@ ActionController::Base#default_url_options?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2964,7 +2903,6 @@ ActionController::Base#edit_polymorphic_path:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -2993,7 +2931,6 @@ ActionController::Base#edit_polymorphic_url:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3022,7 +2959,6 @@ ActionController::Base#enable_fragment_cache_logging:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3051,7 +2987,6 @@ ActionController::Base#enable_fragment_cache_logging=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3080,7 +3015,6 @@ ActionController::Base#etag_with_template_digest:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3109,7 +3043,6 @@ ActionController::Base#etag_with_template_digest=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3138,7 +3071,6 @@ ActionController::Base#etag_with_template_digest?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3167,7 +3099,6 @@ ActionController::Base#etaggers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3196,7 +3127,6 @@ ActionController::Base#etaggers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3225,7 +3155,6 @@ ActionController::Base#etaggers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3270,7 +3199,6 @@ ActionController::Base#forgery_protection_origin_check:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3299,7 +3227,6 @@ ActionController::Base#forgery_protection_origin_check=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3328,7 +3255,6 @@ ActionController::Base#forgery_protection_strategy:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3357,7 +3283,6 @@ ActionController::Base#forgery_protection_strategy=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3399,7 +3324,6 @@ ActionController::Base#fragment_cache_keys:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3428,7 +3352,6 @@ ActionController::Base#fragment_cache_keys=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3457,7 +3380,6 @@ ActionController::Base#fragment_cache_keys?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3505,7 +3427,6 @@ ActionController::Base#head:
   - 0.57.0
   - 0.58.2
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3602,7 +3523,6 @@ ActionController::Base#http_basic_authenticate_or_request_with:
   - 0.51.2
   - 0.52.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3636,7 +3556,6 @@ ActionController::Base#include_all_helpers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3665,7 +3584,6 @@ ActionController::Base#include_all_helpers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3694,7 +3612,6 @@ ActionController::Base#include_all_helpers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3783,7 +3700,6 @@ ActionController::Base#locale:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3812,7 +3728,6 @@ ActionController::Base#locale=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3855,7 +3770,6 @@ ActionController::Base#log_warning_on_csrf_failure:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3884,7 +3798,6 @@ ActionController::Base#log_warning_on_csrf_failure=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3957,7 +3870,6 @@ ActionController::Base#middleware_stack:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -3986,7 +3898,6 @@ ActionController::Base#middleware_stack=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4015,7 +3926,6 @@ ActionController::Base#middleware_stack?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4044,7 +3954,6 @@ ActionController::Base#mimes_for_respond_to:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4073,7 +3982,6 @@ ActionController::Base#mimes_for_respond_to=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4102,7 +4010,6 @@ ActionController::Base#mimes_for_respond_to?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4131,7 +4038,6 @@ ActionController::Base#new_polymorphic_path:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4160,7 +4066,6 @@ ActionController::Base#new_polymorphic_url:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4193,7 +4098,6 @@ ActionController::Base#notice:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4235,7 +4139,6 @@ ActionController::Base#per_form_csrf_tokens:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4264,7 +4167,6 @@ ActionController::Base#per_form_csrf_tokens=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4293,7 +4195,6 @@ ActionController::Base#perform_caching:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4322,7 +4223,6 @@ ActionController::Base#perform_caching=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4399,7 +4299,6 @@ ActionController::Base#raise_on_missing_translations:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4429,7 +4328,6 @@ ActionController::Base#raise_on_missing_translations=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4459,7 +4357,6 @@ ActionController::Base#raise_on_open_redirects:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4488,7 +4385,6 @@ ActionController::Base#raise_on_open_redirects=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4591,7 +4487,6 @@ ActionController::Base#request_forgery_protection_token:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4620,7 +4515,6 @@ ActionController::Base#request_forgery_protection_token=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4687,7 +4581,6 @@ ActionController::Base#rescue_handlers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4716,7 +4609,6 @@ ActionController::Base#rescue_handlers=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4745,7 +4637,6 @@ ActionController::Base#rescue_handlers?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4806,7 +4697,6 @@ ActionController::Base#responder:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4835,7 +4725,6 @@ ActionController::Base#responder=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -4864,7 +4753,6 @@ ActionController::Base#responder?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -5215,7 +5103,6 @@ ActionController::Base#view_paths:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2

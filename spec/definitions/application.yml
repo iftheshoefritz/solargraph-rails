@@ -14,7 +14,6 @@ Rails::Application.<=>:
   - 0.57.0
   - 0.58.2
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -199,7 +198,6 @@ Rails::Application.eager_load!:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -269,7 +267,6 @@ Rails::Application.initializer:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-v0.59
@@ -293,7 +290,6 @@ Rails::Application.initializers:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-v0.59
@@ -317,7 +313,6 @@ Rails::Application.initializers_chain:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-v0.59
@@ -341,7 +336,6 @@ Rails::Application.initializers_for:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-v0.59
@@ -592,7 +586,6 @@ Rails::Application.yaml_tag:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -707,7 +700,6 @@ Rails::Application#default_url_options:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -736,7 +728,6 @@ Rails::Application#default_url_options=:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -791,7 +782,6 @@ Rails::Application#engine_name:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -929,7 +919,6 @@ Rails::Application#isolated?:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -995,7 +984,6 @@ Rails::Application#middleware:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1037,7 +1025,6 @@ Rails::Application#paths:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1084,7 +1071,6 @@ Rails::Application#railtie_name:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
@@ -1149,7 +1135,6 @@ Rails::Application#root:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
