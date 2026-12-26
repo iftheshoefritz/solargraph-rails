@@ -18,6 +18,7 @@ Rails::Application.<=>:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Rails::Application.abstract_railtie?:
   types:

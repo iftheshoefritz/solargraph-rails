@@ -157,6 +157,7 @@ ActionController::Base.append_view_path:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.around_action:
   types:
@@ -234,6 +235,7 @@ ActionController::Base.build_view_context_class:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.cache_store:
   types:
@@ -347,6 +349,7 @@ ActionController::Base.csrf_token_storage_strategy:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -376,6 +379,7 @@ ActionController::Base.csrf_token_storage_strategy=:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -1639,6 +1643,7 @@ ActionController::Base.prepend_view_path:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.presence:
   types:
@@ -1932,7 +1937,7 @@ ActionController::Base.reset_callbacks:
   skip: false
 ActionController::Base.respond_to:
   types:
-  - undefined
+  - Hash{Symbol => Hash{Symbol => Array<Symbol>}}
   skip:
   - 0.48.0
   - 0.49.0
@@ -1960,7 +1965,7 @@ ActionController::Base.respond_to:
   - branch-castwide-v0.59
 ActionController::Base.responders:
   types:
-  - undefined
+  - ActionController::Responder
   skip:
   - 0.48.0
   - 0.49.0
@@ -2047,6 +2052,7 @@ ActionController::Base.subclasses:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.supports_path?:
   types:
@@ -2175,6 +2181,7 @@ ActionController::Base.use_renderer:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.use_renderers:
   types:
@@ -2190,6 +2197,7 @@ ActionController::Base.use_renderers:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.view_cache_dependency:
   types:
@@ -2209,6 +2217,7 @@ ActionController::Base.view_context_class:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.view_paths:
   types:
@@ -2224,6 +2233,7 @@ ActionController::Base.view_paths:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.view_paths=:
   types:
@@ -2239,6 +2249,7 @@ ActionController::Base.view_paths=:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base.with_options:
   types:
@@ -2485,6 +2496,7 @@ ActionController::Base#authenticate_or_request_with_http_digest:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base#authenticate_or_request_with_http_token:
   types:
@@ -3497,6 +3509,7 @@ ActionController::Base#head:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base#headers:
   types:
@@ -3593,6 +3606,7 @@ ActionController::Base#http_basic_authenticate_or_request_with:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActionController::Base#http_cache_forever:
   types:

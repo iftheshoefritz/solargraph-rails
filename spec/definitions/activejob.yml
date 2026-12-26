@@ -1318,6 +1318,7 @@ ActiveJob::Base.subclasses:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 ActiveJob::Base.thread_cattr_accessor:
   types:
@@ -1490,6 +1491,7 @@ ActiveJob::Base#logger:
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
   added_in: 7.2
 ActiveJob::Base#logger=:
