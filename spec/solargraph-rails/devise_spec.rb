@@ -1,6 +1,8 @@
 require 'spec_helper'
 
 RSpec.describe Solargraph::Rails::Devise do
+  let(:api_map) { Solargraph::ApiMap.new }
+
   it "includes devise modules" do
     # Solargraph 0.62.0 through 0.63.0 do not extend classes defined in gems with the
     # ClassMethods of the ActiveSupport::Concern modules they include:
@@ -29,5 +31,16 @@ RSpec.describe Solargraph::Rails::Devise do
     end
 
     expect(completion_at(filename, [3, 23], map)).to include("confirm")
+  end
+
+  it 'includes multi-word devise modules by their constant names' do
+    load_string 'app/models/user.rb', <<~RUBY
+      class User < ActiveRecord::Base
+        devise :database_authenticatable, :confirmable
+      end
+    RUBY
+
+    includes = api_map.pins.select { |pin| pin.is_a?(Solargraph::Pin::Reference::Include) && pin.closure.path == 'User' }
+    expect(includes.map(&:name)).to eq(['Devise::Models::DatabaseAuthenticatable', 'Devise::Models::Confirmable'])
   end
 end
