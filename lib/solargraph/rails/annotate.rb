@@ -20,7 +20,7 @@ module Solargraph
         pins = []
         walker = Walker.from_source(source_map.source)
         walker.comments.each do |_, snip|
-          name, type = snip.text.gsub(/[\(\),:\d]/, '').split[1..2]
+          name, type = snip.text.gsub(/\([^)]*\)|[(),:]/, '').split[1..2]
 
           next unless name && type
 
