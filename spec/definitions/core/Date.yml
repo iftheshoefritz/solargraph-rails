@@ -285,10 +285,10 @@ Date#<=>:
   - 0.58.2
   - 0.59.0
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
@@ -309,10 +309,10 @@ Date#acts_like_date?:
   - 0.57.0
   - 0.58.2
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Date#advance:
   types:
@@ -467,10 +467,10 @@ Date#blank?:
   - 0.57.0
   - 0.58.2
   - 0.60.4
-  - 0.61.0
   - 0.62.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Date#change:
   types:
@@ -493,9 +493,9 @@ Date#compare_with_coercion:
   - 0.51.2
   - 0.52.0
   - 0.60.4
-  - 0.61.0
   - 0.62.1
   - 0.62.2
+  - 0.63.0
   - branch-castwide-master
 Date#days_ago:
   types:

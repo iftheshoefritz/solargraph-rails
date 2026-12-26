@@ -47,11 +47,11 @@ jobs:
           - "0.57.0"
           - "0.58.2"
           - "0.60.4"
-          - "0.61.0"
           - "0.62.2"
+          - "0.63.0"
           - "branch-castwide-master"
         exclude:
-          # solargraph 0.60.4, 0.61.0, 0.62.2 and castwide/solargraph master all set
+          # solargraph 0.60.4, 0.62.2, 0.63.0 and castwide/solargraph master all set
           # required_ruby_version = '>= 3.1', so bundler cannot resolve them on Ruby 3.0
           - versions:
               ruby: "3.0"
@@ -73,18 +73,8 @@ jobs:
               rails-major: "7"
               rails-minor: "1"
             solargraph-version: "0.60.4"
-          - versions:
-              ruby: "3.0"
-              rails-major: "7"
-              rails-minor: "0"
-            solargraph-version: "0.61.0"
-          - versions:
-              ruby: "3.0"
-              rails-major: "7"
-              rails-minor: "1"
-            solargraph-version: "0.61.0"
-          # Ruby 3.1 gets rbs 3, where 0.60.4 and 0.61.0 pass core/Array and
-          # core/Enumerable entries they skip for failing on rbs 4.
+          # Ruby 3.1 gets rbs 3, where 0.60.4 passes core/Array and
+          # core/Enumerable entries it skips for failing on rbs 4.
           # rbs 4 renamed core Array's type parameter from Elem to E, while
           # activesupport's rbs still says Elem; before 0.62.0 Solargraph bound
           # a reopened class's parameters by name, so Elem stays unresolved.
@@ -93,11 +83,12 @@ jobs:
               rails-major: "7"
               rails-minor: "2"
             solargraph-version: "0.60.4"
+          # 0.63.0 covers Rails 7.2, so 0.62.2 runs only on Rails 8.0
           - versions:
               ruby: "3.1"
               rails-major: "7"
               rails-minor: "2"
-            solargraph-version: "0.61.0"
+            solargraph-version: "0.62.2"
           - versions:
               ruby: "3.0"
               rails-major: "7"
@@ -108,6 +99,16 @@ jobs:
               rails-major: "7"
               rails-minor: "1"
             solargraph-version: "0.62.2"
+          - versions:
+              ruby: "3.0"
+              rails-major: "7"
+              rails-minor: "0"
+            solargraph-version: "0.63.0"
+          - versions:
+              ruby: "3.0"
+              rails-major: "7"
+              rails-minor: "1"
+            solargraph-version: "0.63.0"
           # Covered on Rails 7.0 and 7.2; these releases read no gem RBS,
           # so Rails 7.1 adds the least here. Dropped to make room for the
           # castwide master cells on Rails 7.0 and 7.1 below.
