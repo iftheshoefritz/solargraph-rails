@@ -266,7 +266,6 @@ File#compact_blank:
   - 0.52.0
   - 0.57.0
   - 0.60.4
-  - 0.61.0
 File#deep_dup:
   types:
   - undefined

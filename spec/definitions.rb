@@ -42,7 +42,7 @@ class Definitions
     @congrats = []
 
     definitions.each do |meth, data|
-      next if rbs_too_old?(data)
+      next if rbs_too_old?(data) || unstable?(data)
 
       process_single_definition(meth, data)
     end
@@ -164,6 +164,16 @@ class Definitions
     return false unless Gem::Version.new(RBS::VERSION) < Gem::Version.new(data['min_rbs'])
 
     @skipped += 1
+    true
+  end
+
+  # Solargraph versions listed under `unstable:` return a different result
+  # for this entry from run to run, so no result there is checked or recorded.
+  def unstable?(data)
+    return false unless SkipList.applies?(data['unstable'], solargraph_version, rails_major_and_minor_version)
+
+    @skipped += 1
+    @typed += 1 if data['types'] != ['undefined']
     true
   end
 
