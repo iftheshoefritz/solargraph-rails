@@ -1915,7 +1915,7 @@ ActionController::Base.respond_to:
   - branch-castwide-v0.59
 ActionController::Base.responders:
   types:
-  - ActionController::Responder
+  - Class<ActionController::Responder>
   skip:
   - 0.48.0
   - 0.49.0
@@ -1927,10 +1927,15 @@ ActionController::Base.responders:
   - 0.56.1
   - 0.56.2-post
   - 0.56.alpha
+  - 0.57.0
   - 0.57.alpha
   - 0.58.0
+  - 0.58.2
   - 0.59.0
+  - 0.60.4
   - 0.62.1
+  - 0.62.2
+  - 0.63.0
   - branch-2025-09-22
   - branch-better_signature_combination
   - branch-castwide-master
