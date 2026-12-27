@@ -29,7 +29,7 @@ module Solargraph
             pins <<
               Util.build_module_include(
                 ns,
-                "Devise::Models::#{mod.to_s.capitalize}",
+                "Devise::Models::#{mod.to_s.camelize}",
                 Util.build_location(ast, ns.filename)
               )
           end
