@@ -44,4 +44,19 @@ RSpec.describe Solargraph::Rails::Annotate do
     )
     assert_method(api_map, 'MyModel#price', ['BigDecimal'])
   end
+
+  it 'keeps digits in column names' do
+    load_string 'app/models/my_model.rb',
+                <<~RUBY
+      #  address_line1             :string(255)
+      #  sha256                    :string(64)      not null
+      class MyModel < ApplicationRecord
+      end
+    RUBY
+
+    assert_method(api_map, 'MyModel#address_line1', ['String'])
+    assert_method(api_map, 'MyModel#address_line1=', ['String'],
+                  args: { value: 'String' })
+    assert_method(api_map, 'MyModel#sha256', ['String'])
+  end
 end
